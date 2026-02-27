@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<P>post haqida batafsil ma'lumot</P>
+<h1>{{post.title}}</h1>
+<p>{{post.content}}</p>
+<p>{{post.create_at}}</p>
+<p>{{post.update_at}}</p>
+<p>{{post.created_by.get_full_name}}</p>
+<a href="{% url 'home' %}">orqaga qaytish</a>
+
+</body>
+</html>
